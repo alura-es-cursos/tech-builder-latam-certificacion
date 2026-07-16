@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { BookOpen, BrainCircuit, Cloud, Sparkles, Workflow, CheckCircle2, GraduationCap, Clock, Filter, ChevronRight, ShieldCheck, Database, Award, ExternalLink, Calendar, MonitorPlay } from 'lucide-react';
+import { BookOpen, BrainCircuit, Cloud, Sparkles, Workflow, CheckCircle2, GraduationCap, Clock, Filter, ChevronRight, ShieldCheck, Database, Award, ExternalLink, MonitorPlay } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import logoOne from '@/assets/logo-one.png';
@@ -10,10 +10,6 @@ const ALURA_GUIDE_URL = 'https://app.aluracursos.com/formacao-oci-ai-foundations
 const ORACLE_MYLEARN_URL = 'https://mylearn.oracle.com/ou/home';
 const SIMULATOR_URL = 'https://silulador-prueba-oci-foundations.onrender.com';
 const OCI_FOUNDATIONS_ROUTE_URL = 'https://app.aluracursos.com/formacao-certificacion-oci-one';
-
-const FASE_START = '30/07/2026';
-const FASE_END = '02/09/2026';
-const FASE_WEEKS = 6;
 
 // Dominios oficiales del examen OCI AI Foundations Associate (1Z0-1122),
 // según el blueprint publicado por Oracle University.
@@ -277,11 +273,6 @@ export default function CertificacionG10Site() {
               <a href={ALURA_GUIDE_URL} target="_blank" rel="noopener noreferrer">
                 <Button className="rounded-2xl px-5 py-6 text-base">Formación OCI AI Foundations Associate</Button>
               </a>
-            </div>
-
-            <div className="mt-6 inline-flex flex-wrap items-center gap-2 rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-slate-300">
-              <Calendar className="h-4 w-4 text-cyan-300" />
-              <span>Duración de la fase: <strong className="text-white">{FASE_WEEKS} semanas</strong> · del <strong className="text-white">{FASE_START}</strong> al <strong className="text-white">{FASE_END}</strong></span>
             </div>
           </motion.div>
 
