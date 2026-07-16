@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button';
 import logoOne from '@/assets/logo-one.png';
 import logoAlura from '@/assets/logo-alura.png';
 
-const ALURA_GUIDE_URL = 'https://cursos.alura.com.br/app/learning-guide/alura/oci-ai-one';
+const ALURA_GUIDE_URL = 'https://app.aluracursos.com/formacao-oci-ai-foundations-one';
 const ORACLE_MYLEARN_URL = 'https://mylearn.oracle.com/ou/home';
 const SIMULATOR_URL = 'https://silulador-prueba-oci-foundations.onrender.com';
 const OCI_FOUNDATIONS_ROUTE_URL = 'https://app.aluracursos.com/formacao-certificacion-oci-one';
