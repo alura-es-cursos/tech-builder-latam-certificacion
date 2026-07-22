@@ -4,7 +4,7 @@ import { BookOpen, BrainCircuit, Cloud, Sparkles, Workflow, CheckCircle2, Gradua
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import logoOne from '@/assets/logo-one.png';
-import logoAlura from '@/assets/logo-alura.png';
+import logoAlura from '@/assets/logoalura.png';
 
 const ALURA_GUIDE_URL = 'https://app.aluracursos.com/formacao-oci-ai-foundations-one';
 const ORACLE_MYLEARN_URL = 'https://mylearn.oracle.com/ou/home';
