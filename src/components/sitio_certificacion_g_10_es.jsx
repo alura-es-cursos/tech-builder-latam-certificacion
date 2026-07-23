@@ -8,7 +8,7 @@ import logoAlura from '@/assets/logoalura.png';
 
 const ALURA_GUIDE_URL = 'https://app.aluracursos.com/formacao-oci-ai-foundations-one';
 const ORACLE_MYLEARN_URL = 'https://mylearn.oracle.com/ou/home';
-const SIMULATOR_URL = 'https://silulador-prueba-oci-foundations.onrender.com';
+const SIMULATOR_URL = 'https://simulador-oci-ai-latam.onrender.com/';
 const OCI_FOUNDATIONS_ROUTE_URL = 'https://app.aluracursos.com/formacao-certificacion-oci-one';
 
 // Dominios oficiales del examen OCI AI Foundations Associate (1Z0-1122),
