@@ -10,6 +10,8 @@ const ALURA_GUIDE_URL = 'https://app.aluracursos.com/formacao-oci-ai-foundations
 const ORACLE_MYLEARN_URL = 'https://mylearn.oracle.com/ou/home';
 const SIMULATOR_URL = 'https://simulador-oci-ai-latam.onrender.com/';
 const OCI_FOUNDATIONS_ROUTE_URL = 'https://app.aluracursos.com/formacao-certificacion-oci-one';
+// Curso que agrupa los 4 dominios de introducción (IA, ML, Deep Learning e IA Generativa/LLMs)
+const INTRO_COURSE_URL = 'https://app.aluracursos.com/course/oci-ai-foundations';
 
 // Dominios oficiales del examen OCI AI Foundations Associate (1Z0-1122),
 // según el blueprint publicado por Oracle University.
@@ -29,6 +31,7 @@ const domains = [
       'Casos de uso reales de IA en distintas industrias',
     ],
     color: 'from-slate-50 to-slate-100',
+    link: INTRO_COURSE_URL,
   },
   {
     id: 'machine-learning',
@@ -45,6 +48,7 @@ const domains = [
       'Métricas de evaluación y validación de modelos',
     ],
     color: 'from-violet-50 to-indigo-100',
+    link: INTRO_COURSE_URL,
   },
   {
     id: 'deep-learning',
@@ -61,6 +65,7 @@ const domains = [
       'Entrenamiento, funciones de pérdida y optimización',
     ],
     color: 'from-emerald-50 to-teal-100',
+    link: INTRO_COURSE_URL,
   },
   {
     id: 'generativa-llm',
@@ -77,6 +82,7 @@ const domains = [
       'Fine-tuning y Retrieval-Augmented Generation (RAG)',
     ],
     color: 'from-sky-50 to-cyan-100',
+    link: INTRO_COURSE_URL,
   },
   {
     id: 'portafolio-oci',
@@ -529,7 +535,7 @@ export default function CertificacionG10Site() {
                         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-slate-500">{domain.badge}</p>
                         <h3 className="mt-3 text-2xl font-bold sm:text-3xl">{domain.title}</h3>
                         <p className="mt-4 leading-7 text-slate-700">{domain.summary}</p>
-                        <a href={ALURA_GUIDE_URL} target="_blank" rel="noopener noreferrer">
+                        <a href={domain.link || ALURA_GUIDE_URL} target="_blank" rel="noopener noreferrer">
                           <Button className="mt-4 rounded-full">Estudiar este dominio en Alura</Button>
                         </a>
                         <div className="mt-5 grid gap-3 sm:grid-cols-2">
