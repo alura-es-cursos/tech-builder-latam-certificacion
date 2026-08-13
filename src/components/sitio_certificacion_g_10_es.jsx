@@ -101,6 +101,7 @@ const domains = [
       'Integración de servicios de IA en arquitecturas cloud',
     ],
     color: 'from-orange-50 to-amber-100',
+    link: IA_SERVICES_COURSE_URL,
   },
   {
     id: 'genai-23ai',
