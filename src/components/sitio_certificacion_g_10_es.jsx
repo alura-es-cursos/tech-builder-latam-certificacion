@@ -12,6 +12,8 @@ const SIMULATOR_URL = 'https://simulador-oci-ai-latam.onrender.com/';
 const OCI_FOUNDATIONS_ROUTE_URL = 'https://app.aluracursos.com/formacao-certificacion-oci-one';
 // Curso que agrupa los 4 dominios de introducción (IA, ML, Deep Learning e IA Generativa/LLMs)
 const INTRO_COURSE_URL = 'https://app.aluracursos.com/course/oci-ai-foundations';
+// Curso que cubre OCI Generative AI/Database 23ai y los Servicios de IA de OCI
+const IA_SERVICES_COURSE_URL = 'https://app.aluracursos.com/course/certificacion-oci-ai-foundations-servicios-soluciones-ia';
 
 // Dominios oficiales del examen OCI AI Foundations Associate (1Z0-1122),
 // según el blueprint publicado por Oracle University.
@@ -115,6 +117,7 @@ const domains = [
       'Seguridad y gobernanza de datos en soluciones generativas',
     ],
     color: 'from-rose-50 to-pink-100',
+    link: IA_SERVICES_COURSE_URL,
   },
   {
     id: 'servicios-ia-oci',
@@ -132,6 +135,7 @@ const domains = [
       'OCI Digital Assistant: chatbots y asistentes virtuales',
     ],
     color: 'from-slate-50 to-indigo-100',
+    link: IA_SERVICES_COURSE_URL,
   },
 ];
 
@@ -296,7 +300,7 @@ export default function CertificacionG10Site() {
                   </div>
                   <div className="rounded-3xl bg-white/10 p-5">
                     <p className="text-sm text-slate-300">Carga total</p>
-                    <p className="mt-2 text-4xl font-bold">A definir h</p>
+                    <p className="mt-2 text-4xl font-bold">18 H</p>
                   </div>
                   <div className="rounded-3xl bg-white/10 p-5">
                     <p className="text-sm text-slate-300">Obligatorio</p>
